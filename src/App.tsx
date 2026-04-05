@@ -1,4 +1,4 @@
-import { Home, Briefcase, Layers, Mail, Route as RouteIcon, Package } from 'lucide-react';
+import { Home, Layers, Mail, Route as RouteIcon, Package } from 'lucide-react';
 import { NavBar } from '@/components/ui/tubelight-navbar';
 import { Footer } from '@/components/ui/footer-section';
 import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
