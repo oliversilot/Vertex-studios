@@ -1,4 +1,4 @@
-import { Home, Briefcase, Layers, Mail, Route, Package } from 'lucide-react';
+import { Home, Briefcase, Layers, Mail, Route as RouteIcon, Package } from 'lucide-react';
 import { NavBar } from '@/components/ui/tubelight-navbar';
 import { Footer } from '@/components/ui/footer-section';
 import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
@@ -18,7 +18,7 @@ import './index.css';
 const navItems = [
   { name: 'Home', url: '/#home', icon: Home },
   { name: 'Diensten', url: '/#diensten', icon: Layers },
-  { name: 'Werkwijze', url: '/#werkwijze', icon: Route },
+  { name: 'Werkwijze', url: '/#werkwijze', icon: RouteIcon },
   { name: 'Pakketten', url: '/#pakketten', icon: Package },
   { name: 'Contact', url: '/#contact', icon: Mail }
 ];
